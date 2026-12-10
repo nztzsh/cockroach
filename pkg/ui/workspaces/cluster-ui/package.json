@@ -31,7 +31,7 @@
   "keywords": [],
   "license": "MIT",
   "dependencies": {
-    "@ant-design/icons": "^5.3.6",
+    "@ant-design/icons": "5.4.0",
     "@babel/runtime": "^7.12.13",
     "@cockroachlabs/design-tokens": "0.4.5",
     "@cockroachlabs/icons": "0.5.2",
