@@ -58,7 +58,7 @@
     "lodash": "4.17.21",
     "long": "^4.0.0",
     "luxon": "3.5.0",
-    "moment": "^2.29.4",
+    "moment": "2.31.0",
     "moment-timezone": "^0.5.42",
     "moment-timezone-data-webpack-plugin": "^1.5.1",
     "protobufjs": "6.8.6",
