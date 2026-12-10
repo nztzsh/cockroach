@@ -148,7 +148,7 @@
     "eslint-plugin-react-hooks": "4.6.0",
     "fetch-mock": "^9.10.7",
     "file-loader": "^6.0.0",
-    "http-proxy-middleware": "^1.0.5",
+    "http-proxy-middleware": "4.2.2",
     "identity-obj-proxy": "^3.0.0",
     "jest": "^27.5.1",
     "jest-canvas-mock": "^2.4.0",
